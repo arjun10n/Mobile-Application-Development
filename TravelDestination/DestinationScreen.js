@@ -1,0 +1,52 @@
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#7fa1c3',
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 20,
+  },
+  card: {
+    width: '100%',
+    backgroundColor: '#8fb1d1',
+    borderRadius: 18,
+    paddingVertical: 35,
+    paddingHorizontal: 20,
+    elevation: 6,
+  },
+  appTitle: {
+    fontSize: 32,
+    fontWeight: 'bold',
+    color: '#fff',
+    textAlign: 'center',
+    marginBottom: 15,
+  },
+  heading: {
+    fontSize: 20,
+    color: '#f4f8fc',
+    textAlign: 'center',
+    marginBottom: 28,
+    fontWeight: '500',
+  },
+  input: {
+    width: '100%',
+    height: 50,
+    backgroundColor: '#fff',
+    borderRadius: 10,
+    paddingHorizontal: 15,
+    fontSize: 16,
+    marginBottom: 20,
+  },
+  button: {
+    width: '100%',
+    backgroundColor: '#5f7fa3',
+    paddingVertical: 14,
+    borderRadius: 10,
+    alignItems: 'center',
+  },
+  buttonText: {
+    color: '#fff',
+    fontSize: 18,
+    fontWeight: 'bold',
+  },
+});

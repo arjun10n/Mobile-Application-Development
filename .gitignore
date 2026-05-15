@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# React Native
+android/app/build/
+android/build/
+ios/build/
+
+# caches
+.gradle/
+build/
+dist/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
